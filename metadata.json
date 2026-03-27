@@ -1,0 +1,7 @@
+{
+  "name": "Payos V26",
+  "description": "NDV123",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
